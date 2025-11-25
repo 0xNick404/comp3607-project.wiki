@@ -2,9 +2,9 @@
 
 ### Team Members
 
-| Full Name          | GitHub Username |
-| ------------------ |:---------------:|
-| Nicholas Grimes    | 0xNick404       |
-| Shiann Noriega     | Actually-Shy    |
-| Mahaveer Ragbir    | veerragbir      |
+| Full Name          | GitHub Username | Student ID |
+| ------------------ |:---------------:|:----------:|
+| Nicholas Grimes    | 0xNick404       | 816040063  |
+| Shiann Noriega     | Actually-Shy    | 816035120  |
+| Mahaveer Ragbir    | veerragbir      | 816019851  |
 
