@@ -131,16 +131,179 @@ Functions,300,"What is the return type of int add(int a, int b)?",int,void,doubl
 
 **PDF**:
 ```
+UWI COMP3607 JEOPARDY GAME - FINAL REPORT
+
+Generated: 2025-11-26 12:45:30
+
+  
+
+================================================================================
+
+  
+
+FINAL SCORES
+
+  
+
+RANK   PLAYER NAME                                  SCORE
+
+1      John Doe \*\*\* WINNER! \*\*\*               $2400
+
+2      Sarah                                        $1800
+
+3      Mike                                         $1200
+
+4      Alicia                                       $900
+
+  
+
+================================================================================
+
+  
+
+TURN BY TURN HISTORY
+
+  
+
+TURN   PLAYER        CATEGORY          VALUE       ANSWER       RESULT                 TOTAL
+
+1      John Doe         Functions       $300         A          CORRECT (+300)         300
+
+2      Sarah             Loops          $400         B          WRONG (-400)          -400
+
+3      Mike             Arrays          $200         C          CORRECT (+200)         200
+
+4      John Doe         Functions       $500          D         CORRECT (+500)         800
+
+5      Alicia           Recursion       $300          C          WRONG (-300)          -300
+
+6      Sarah            Strings         $600          A          CORRECT (+600)          200
+
+7      Mike             Pointers        $100          D          WRONG (-100)            100
+
+  
+
+================================================================================
 
 ```
 
 **TXT**:
 ```
+UWI COMP3607 JEOPARDY GAME - FINAL REPORT
+
+Generated: 2025-11-26 12:45:30
+
+  
+
+================================================================================
+
+  
+
+FINAL SCORES
+
+  
+
+RANK   PLAYER NAME                                  SCORE
+
+1      John Doe \*\*\* WINNER! \*\*\*               $2400
+
+2      Sarah                                         $1800
+
+3      Mike                                          $1200
+
+4      Alicia                                         $900
+
+  
+
+================================================================================
+
+  
+
+TURN BY TURN HISTORY
+
+  
+
+TURN   PLAYER           CATEGORY              VALUE        ANSWER               RESULT                 TOTAL
+
+1      John Doe          Functions             $300          A                  CORRECT (+300)         300
+
+2      Sarah             Loops                 $400          B                   WRONG (-400)         -400
+
+3      Mike              Arrays                 $200         C                   CORRECT (+200)        200
+
+4      John Doe          Functions              $500         D                   CORRECT (+500)        800
+
+5      Alicia            Recursion              $300         C                   WRONG (-300)         -300
+
+6      Sarah             Strings               $600          A                   CORRECT (+600)        200
+
+7      Mike              Pointers              $100          D                   WRONG (-100)          100
+
+  
+
+=================================================================================
 
 ```
 
 **DOCX**:
 ```
+UWI COMP3607 JEOPARDY GAME - FINAL REPORT
+
+Generated: 2025-01-01T14:22:10
+
+  
+
+============================================================
+
+                     FINAL SCORES
+
+============================================================
+
+  
+
+RANK   PLAYER NAME                 SCORE
+
+1      John Doe \*\*\* WINNER! \*\*\*    2400
+
+2      Sarah                       1800
+
+3      Mike                        1200
+
+4      Alicia                      900
+
+  
+
+------------------------------------------------------------
+
+  
+
+============================================================
+
+                 TURN BY TURN HISTORY
+
+============================================================
+
+  
+
+TURN   PLAYER          CATEGORY             VALUE   RESULT            TOTAL
+
+1      John Doe        Functions            $300    CORRECT (+300)    300
+
+2      Sarah          Loops                $400    WRONG (-400)      -400
+
+3      Mike            Arrays               $200    CORRECT (+200)    200
+
+4      John Doe        Functions            $500    CORRECT (+500)    800
+
+5      Alicia           Recursion            $300    WRONG (-300)      -300
+
+6      Sarah           Strings              $600    CORRECT (+600)    200
+
+7      Mike            Pointers             $100    WRONG (-100)      100
+
+  
+
+------------------------------------------------------------
 
 ```
 
