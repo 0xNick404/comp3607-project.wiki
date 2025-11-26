@@ -54,6 +54,26 @@ mvn site
 java -jar target/comp3607-jeopardy-1.0-SNAPSHOT.jar
 ```
 
+- Open Summary Report After the Game
+
+The following commands will open the summary report with your system's default application for the file type:
+
+- **PDF**:
+    ```
+    start jeopardy_report.pdf
+    ```
+
+- **TXT**:
+    ```
+    start jeopardy_report.txt
+    ```
+
+- **DOCX**:
+    ```
+    start jeopardy_report.docx
+    ```
+
+
 ### 4. Run Unit Tests
 - Run All Tests
 ```
