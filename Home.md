@@ -1,6 +1,6 @@
-## Welcome to the COMP 3607 Group 7 Project wiki!
+# Welcome to the COMP 3607 Group 7 Project wiki!
 
-### Team Members
+## Team Members
 
 | Full Name          | GitHub Username | Student ID |
 | ------------------ |:---------------:|:----------:|
