@@ -76,19 +76,19 @@ The following commands will open the summary report with your system's default a
 
 ### 4. Run Unit Tests
 - Run All Tests
-```
-mvn test
-```
+    ```
+    mvn test
+    ```
 
 - Run Specific Test Classes
-```
-mvn test -Dtest=class_name
-```
+    ```
+    mvn test -Dtest=class_name
+    ```
 
 - Run Specific Test Class Methods
-```
-mvn test -Dtest="class_name#method_name"
-```
+    ```
+    mvn test -Dtest="class_name#method_name"
+    ```
 
 ### 5. Generate JavaDoc Documentation
 ```
@@ -96,9 +96,9 @@ mvn javadoc:javadoc
 ```
 
 - Open HTML Document
-```
-start target\site\apidocs\index.html
-```
+    ```
+    start target\site\apidocs\index.html
+    ```
 
 
 # File Format Details
