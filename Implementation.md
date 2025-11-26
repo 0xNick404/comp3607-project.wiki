@@ -1,33 +1,146 @@
-**Implementation Summary:**
+# Environment Setup and Execution Instructions
 
-1. **Data Loading:**
+## Requirements
 
-Reads CSV, JSON, and XML using independent loader classes with validation.\
-Handles:Missing fields, Incorrect formatting ,Empty categories
+- JDK 21 or newer
+- Apache Maven 3.9.11
+- Git
 
-2. **GamePlay Logic:**
+## Installation
 
- Supports 1–4 players.\
-&#x20;Automatically cycles turns.\
-&#x20;Validates numeric categories and dollar values.\
-&#x20;Tracks:Correct answers,Incorrect answers,Final scores
+### JDK 21
 
-3. **Process Mining Logic:**
+First check to see if you have Java installed and the version
+```
+java -version
+```
 
-Every action is logged:Question selected, Player buzz-in, Correct/incorrect, Score updates ,Game end\
-Format: CSV\
-Columns include timestamps, event type, and player ID
+If you do not have JDK 21 or newer installed you can visit [Oracle](https://www.oracle.com/java/technologies/downloads/) to install
 
-4. **Report Generation:**
+### Apache Maven 3.9.11
 
-Three formats are supported:
+First check to see if you have Apache Maven installed and the version
+```
+mvn -v
+```
 
-- TXT (basic text)
+If you do not have Apache Maven 3.9.11 installed you can visit [Apache Maven](https://maven.apache.org/download.cgi) to install
 
-- PDF (iText)
+### Git
 
-- Docx (Apache POI)
+First check to see if you have Git installed
+```
+git --verion
+```
 
-All show:Player scores,Turn By Turn History,Winner,Session duration
+If you do not have Git installed you can visit [Git](https://git-scm.com/book/ms/v2/Getting-Started-Installing-Git) to install
+
+## Usage
+
+### 1. Clone the Repository
+```
+git clone https://github.com/0xNick404/comp3607-project.git
+cd comp3607-project
+```
+
+### 2. Build the Application
+```
+mvn clean package
+```
+
+### 3. Run the Game
+```
+java -jar target/comp3607-jeopardy-1.0-SNAPSHOT.jar
+```
+
+### 4. Run Unit Tests
+- Run All Tests
+```
+mvn test
+```
+
+- Run Specific Test Classes
+```
+mvn test -Dtest=class_name
+```
+
+- Run Specific Test Class Methods
+```
+mvn test -Dtest="class_name#method_name"
+```
+
+### 5. Generate JavaDoc Documentation
+```
+mvn javadoc:javadoc
+```
 
 
+# File Format Details
+
+## Game Files:
+
+**CSV**:
+```
+Category,Value,Question,OptionA,OptionB,OptionC,OptionD,CorrectAnswer
+Functions,300,"What is the return type of int add(int a, int b)?",int,void,double,none,A
+```
+
+**JSON**:
+```
+[
+    {
+        "Category": "Functions",
+        "Value": 300,
+        "Question": "What is the return type of int add(int a, int b)?",
+        "Options": {
+            "A": "int",
+            "B": "void",
+            "C": "double",
+            "D": "none"
+        },
+        "CorrectAnswer": "A"
+    }
+]
+```
+
+**XML**:
+```
+<JeopardyQuestions>
+    <QuestionItem>
+        <Category>Functions</Category>
+        <Value>300</Value>
+        <QuestionText>What is the return type of int add(int a, int b)?</QuestionText>
+        <Options>
+            <OptionA>int</OptionA>
+            <OptionB>void</OptionB>
+            <OptionC>double</OptionC>
+            <OptionD>none</OptionD>
+        </Options>
+        <CorrectAnswer>A</CorrectAnswer>
+    </QuestionItem>
+</JeopardyQuestions>
+```
+
+## Summary Report Files:
+
+**PDF**:
+```
+
+```
+
+**TXT**:
+```
+
+```
+
+**DOCX**:
+```
+
+```
+
+## Process Mining Event Log File:
+
+**CSV**:
+```
+Case_ID,Player_ID,Activity,Timestamp,Category,Question_Value,Answer_Given,Result,Score_After_Play
+```
