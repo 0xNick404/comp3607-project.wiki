@@ -36,7 +36,6 @@ A Multi-Player Jeopardy Game application in Java that runs locally on one device
 - Loading question data from CSV, JSON, and XML formats
 - Implementing a pluggable Report Generator (TXT, PDF, DOCX)
 - Logging all game events in a Process Mining Log
-- Designing user interface for player interactions
 - Implementing scoring, question selection, and turn management
 - Applying SOLID and design patterns throughout the architecture
 - Writing automated unit tests for core components
