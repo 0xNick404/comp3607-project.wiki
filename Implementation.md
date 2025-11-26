@@ -73,6 +73,11 @@ The following commands will open the summary report with your system's default a
     start jeopardy_report.docx
     ```
 
+- Open Process Mining Log Report After the Game
+
+The following command will open the process mining log report with your system's default application for the file type (CSV):
+  
+    start game_event_log.csv
 
 ### 4. Run Unit Tests
 - Run All Tests
