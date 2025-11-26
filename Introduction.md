@@ -57,6 +57,13 @@ A Multi-Player Jeopardy Game application in Java that runs locally on one device
 - A graphical user interface (GUI) for the game
 - Creation of additional categories and questions other than the data provided in the sample files
 
+### Assumptions:
+
+- Users have a basic understanding of Jeopardy-style gameplay
+- Users have basic computer literacy, such as typing commands or inputs into a terminal
+- The device running the application has sufficient processing power and memory for the app
+- Users will be running the application on a Windows operating system (Windows 10 or later)
+
 ### Constraints:
 
 - It needs to be completed by the 26<sup>th</sup> November, 2025
