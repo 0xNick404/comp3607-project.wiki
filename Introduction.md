@@ -1,58 +1,46 @@
-### Project Overview
+## Project Scope
 
-This project is a fully featured **Multi-Player Jeopardy Game** implemented in **Java**, supporting **1–4 players** and offering a modular, extensible architecture. Question data is dynamically loaded from **CSV**, **JSON**, and **XML** sources, enabling easy expansion or customization of game content.
+### Project Name:
 
-A built-in **Process Mining Log** records all player actions and game events, supporting analytics, auditing, and debugging. At the end of each game session, reports can be automatically generated in **TXT**, **PDF**, or **DOCX** formats through a flexible, pluggable **Report Generator** framework.
+COMP 3607 Project
 
-***
+### Description:
 
+Local Multi-Player Jeopardy Game that supports 1 - 4 players and generates a summary report (PDF, TXT, or DOCX) and a Process Mining event log (game_event_log.csv) at the end of each game
 
-### Design Goals and Architecture
+### Deadline:
 
-The system is structured to showcase strong **Object-Oriented Design** and the use of industry-standard engineering practices. Major guiding principles include:
+26<sup>th</sup> November, 2025
 
-- **SOLID Principles**\
-  Ensuring high cohesion, loose coupling, and clear separation of responsibilities.
+### Leader:
 
-- **Modularity & Extensibility**\
-  Each subsystem—game engine, question parsers, log manager, and report generators—is independently interchangeable and easy to extend.
+Nicholas Grimes
 
-- **Design Patterns**\
-  Patterns such as **Strategy**, **Factory**, and **State** **Method** are applied to create flexible behaviors (e.g., loading different file formats or generating different report types).
+### Team Members
 
-- **Automated Testing**\
-  Comprehensive JUnit test cases validate key components including question parsing, state transitions, scoring logic, log creation, and report output.
+- Shiann Noriega
+- Mahaveer Ragbir
 
-***
+### Goal:
 
+Create a local Multi-Player Jeopardy Game that supports 1 - 4 players and generates a summary report (PDF, TXT, or DOCX) and a Process Mining event log (game_event_log.csv) at the end of each game while adhering to all five SOLID principles, using &geq; 3 design patterns, Maven build, JUnit tests, GitHub repo for version control and collaboration and JavaDoc for documentation
 
-### Key Features
+### Deliverable(s):
 
-- **Multi-User Gameplay (1–4 Players)**\
-  Fully interactive Jeopardy-style gameplay with buzzing, answering, scoring, and Final Jeopardy mode.
+A Multi-Player Jeopardy Game application in Java that runs locally on one device and supports 1 to 4 players competing in turn-based gameplay and generates a summary report and a Process Mining event log at the end of the game
 
-- **Multi-Format Question Loading**\
-  Automatically load question banks from:
+### Tasks (In-Scope Items):
 
-  - CSV files
+-
+-
+-
 
-  - JSON documents
+### Out-of-scope Items:
 
-  - XML datasets
+- A graphical user interface (GUI) for the game
+- Creation of additional categories and questions other than the data provided in the sample files
 
-- **Process Mining Log**\
-  Every decision, buzz event, question selection, answer result, and score change is recorded for traceability.
+### Constraints:
 
-- **Report Generation Engine**\
-  Export complete game summaries—including rankings, scores, and turn-by-turn history—as:
-
-  - **TXT**
-
-  - **PDF**
-
-  - **DOCX**\
-    Thanks to a clean report generator interface, additional formats can be added with minimal effort.
-
-- **Clean, Maintainable Architecture**\
-  Components are organized for readability, clear responsibility boundaries, and future growth.
-
+- It needs to be completed by the 26<sup>th</sup> November, 2025
+- Team Members have varying availability due to commitments to other enrolled courses
