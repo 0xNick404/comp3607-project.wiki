@@ -32,23 +32,14 @@ A Multi-Player Jeopardy Game application in Java that runs locally on one device
 ### Tasks (In-Scope Items):
 
 - Implementing a multiplayer Jeopardy game engine in Java
-
-- Supporting 1–4 player gameplay
-
+- Support for 1–4 player turn-based gameplay locally
 - Loading question data from CSV, JSON, and XML formats
-
 - Implementing a pluggable Report Generator (TXT, PDF, DOCX)
-
 - Logging all game events in a Process Mining Log
-
 - Designing user interface for player interactions
-
 - Implementing scoring, question selection, and turn management
-
 - Applying SOLID and design patterns throughout the architecture
-
 - Writing automated unit tests for core components
-
 - Providing documentation for data formats and gameplay flow
 
 
@@ -56,6 +47,7 @@ A Multi-Player Jeopardy Game application in Java that runs locally on one device
 
 - A graphical user interface (GUI) for the game
 - Creation of additional categories and questions other than the data provided in the sample files
+- Implementing Jeopardy features such as the Daily Double and Final Jeopardy
 
 ### Assumptions:
 
