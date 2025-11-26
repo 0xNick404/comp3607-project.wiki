@@ -1,55 +1,72 @@
-**Design Patterns Used:**
+# Design Patterns
 
-**Strategy:**  
+## Facade
 
-1.  TXTReportGenerator(Concrete Strategy)
+#### Usage
 
-2. PDFReportGenerator(Concrete Strategy)
 
-3. DocxReportGenerator(Concrete Strategy)
 
-4. ReportGenerator(Strategy Interface)
+#### Justification
 
-5. FileParserStrategy(Interface)
 
-6. CSVFileParser
 
-7. JSONFileParser
+## Factory
 
-8. XMLFileParser
+#### Usage
 
-9. FileParserContext
 
-**Facade:**
 
-1. ReportExecutor
+#### Justification
 
-**Factory:**
 
-1. PlayerFactory
 
-2. PlayerInitFactory
+## Observer
 
-3. ParserFactory
+#### Usage
 
-4. RandomFileFactory
 
-**State:**
 
-1. GameEngine
+#### Justification
 
-2. GameOverState
 
-3. GameState(Interface)
 
-4. PlayerTurnState
+## State
 
-5. SelectQuestionsState
+#### Usage
 
-6. UpdateScoreState
 
-7. CheckAnswerState
 
-8. AskQuestionState
+#### Justification
 
-9. AcceptAnswerState
+
+
+## Strategy
+
+#### Usage
+
+
+
+#### Justification
+
+
+
+
+# SOLID Principles
+
+## Single Responsibility Principle
+
+
+
+## Open/Closed Principle
+
+
+
+## Liskov Substitution Principle
+
+
+
+## Interface Segregation Principle
+
+
+
+## Dependency Inversion Principle
