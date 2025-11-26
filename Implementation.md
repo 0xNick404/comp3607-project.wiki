@@ -77,7 +77,7 @@ mvn javadoc:javadoc
 
 - Open HTML Document
 ```
-start target\site\index.html
+start target\site\apidocs\index.html
 ```
 
 
