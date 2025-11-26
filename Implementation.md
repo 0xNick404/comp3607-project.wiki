@@ -46,6 +46,7 @@ cd comp3607-project
 ### 2. Build the Application
 ```
 mvn clean package
+mvn site
 ```
 
 ### 3. Run the Game
@@ -72,6 +73,11 @@ mvn test -Dtest="class_name#method_name"
 ### 5. Generate JavaDoc Documentation
 ```
 mvn javadoc:javadoc
+```
+
+- Open HTML Document
+```
+start target\site\index.html
 ```
 
 
