@@ -34,7 +34,7 @@
 
 #### Usage
 
-
+Gameplay Logic
 
 #### Justification
 
@@ -44,11 +44,11 @@
 
 #### Usage
 
-
+File Parsing (FileParserStrategy.java, FileParserContext.java, CSVFileParser.java, JSONFileParser.java, XMLFileParser.java)
 
 #### Justification
 
-
+The game supports multiple file formats (CSV, JSON and XML), with each format requiring a different parsing algorithm, but the output (a list of Question objects) is the same. The strategy design pattern allows the program to swap between CSV, JSON or XML parsing strategies based on the selected file, without modifying game logic. Each file format parser (CSVFileParser, JSONFileParser, XMLFileParser) contains only the logic relevant to that format, improving readability and testability. The parser is chosen at runtime depending on the file extension, which is the Strategy pattern's intent.
 
 
 # SOLID Principles
