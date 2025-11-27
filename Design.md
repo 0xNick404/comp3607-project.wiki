@@ -48,7 +48,7 @@ Gameplay Logic (GameState.java, GameEngine.java, PlayerTurnState.java, SelectQue
 
 #### Justification
 
-
+Without the State pattern, the GameEngine must check the current game phase using numerous if/else statements, making the class harder to read and more prone to errors.
 
 ## Strategy
 
@@ -77,6 +77,8 @@ A class should have only one reason to change.
 Software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification.
 
 The implementation of the file parsing follows the Open/Closed Principle because if new file formats are added to the project, only a new parser implementing the strategy interface is needed. No changes to the current parsers will be required.
+
+The State Design pattern used for the gameplay logic also follows the Open/Closed Principle, as adding a new state involves creating a new state class without needing to modify the existing state classes or the main context class.
 
 ## Liskov's Substitution Principle
 
