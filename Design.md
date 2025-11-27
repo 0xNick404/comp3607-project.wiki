@@ -69,9 +69,11 @@ A class should have only one reason to change.
 
 Software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification.
 
+The implementation of the file parsing follows the Open/Closed Principle because if new file formats are added to the project, only a new parser implementing the strategy interface is needed. No changes to the current parsers will be required.
+
 ## Liskov's Substitution Principle
 
-Derived or child classes must be substitutable for their base or parent classes
+Derived or child classes must be substitutable for their base or parent classes.
 
 ## Interface Segregation Principle
 
