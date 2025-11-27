@@ -3,23 +3,23 @@
 ## Facade
 
 #### Usage
-
+Report(ReportExecutor)
 
 
 #### Justification
-
+The Facade pattern is used to make report generation easier and cleaner for the rest of the system. Instead of requiring other classes to know which report generator to create or how each format works, the ReportExecutor provides one simple method that handles everything. This hides the complexity of choosing strategies and managing errors, reduces duplication, and makes the code easier to maintain. Using a Facade keeps the system more organized and ensures that all report generation goes through one straightforward entry point.
 
 
 ## Factory
 
 #### Usage
-Report(ReportExecutor)
+
 
 
 
 #### Justification
 
-The Facade pattern is used to make report generation easier and cleaner for the rest of the system. Instead of requiring other classes to know which report generator to create or how each format works, the ReportExecutor provides one simple method that handles everything. This hides the complexity of choosing strategies and managing errors, reduces duplication, and makes the code easier to maintain. Using a Facade keeps the system more organized and ensures that all report generation goes through one straightforward entry point.
+
 
 
 
