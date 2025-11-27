@@ -38,6 +38,8 @@ Logging(EventListener,SimpleEventListener,EventPublisher,SimpleEventPublisher,Ev
 
 #### Justification
 
+The Observer pattern is used so the game can notify multiple parts of the system whenever something happens. The EventPublisher sends updates, and any listener like SimpleEventListener or CSVEventLogger can respond automatically. This means the publisher doesn’t need to know about the listeners, making the system flexible and easy to extend. It also keeps event handling organized and makes logging and tracking easier as the game grows.
+
 
 
 ## State
@@ -71,6 +73,9 @@ The Strategy pattern is used in the report-generation subsystem to support multi
 ## Single Responsibility Principle
 
 A class should have only one reason to change.
+
+The Single Responsibility Principle is followed because each part of the reporting system has one clear job. The ReportGenerator interface only defines the rule for generating a report. The concrete classes like DocxReportGenerator and PDFReportGenerator focus only on creating their specific file types using their required libraries. Meanwhile, the ReportExecutor handles the overall workflow, such as choosing the file path and dealing with errors. This keeps formatting logic separate from execution logic, ensuring each class has only one reason to change.
+
 
 ## Open/Closed Principle
 
