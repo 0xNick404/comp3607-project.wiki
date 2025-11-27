@@ -45,14 +45,12 @@ cd comp3607-project
 
 ### 2. Build the Application
 ```
-mvn clean install
-mvn package
-mvn site
+mvn clean package
 ```
 
 ### 3. Run the Game
 ```
-java -jar target/comp3607-jeopardy-1.0-SNAPSHOT.jar
+mvn exec:java -Dexec.mainClass="com.example.App"
 ```
 
 - Open Summary Report After the Game
@@ -98,6 +96,7 @@ The following command will open the process mining log report with your system's
 
 ### 5. Generate JavaDoc Documentation
 ```
+mvn site
 mvn javadoc:javadoc
 ```
 
