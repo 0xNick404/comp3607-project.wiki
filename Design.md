@@ -34,7 +34,7 @@
 
 #### Usage
 
-Gameplay Logic
+Gameplay Logic (GameState.java, GameEngine.java, PlayerTurnState.java, SelectQuestionState.java, AskQuestionState.java, AcceptAnswerState.java, CheckAnswerState.java, UpdateScoreState.java, GameOverState.java)
 
 #### Justification
 
