@@ -30,7 +30,7 @@ If you do not have Apache Maven 3.9.11 installed you can visit [Apache Maven](ht
 
 First check to see if you have Git installed
 ```
-git --verion
+git --version
 ```
 
 If you do not have Git installed you can visit [Git](https://git-scm.com/book/ms/v2/Getting-Started-Installing-Git) to install
