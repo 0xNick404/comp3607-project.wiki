@@ -13,11 +13,17 @@ The Facade pattern is used to make report generation easier and cleaner for the 
 ## Factory
 
 #### Usage
+FileParser(ParserFactory,RandomFileFactory)
+
+Player(PlayerFactory,PlayerInitFactory)
 
 
 
 
 #### Justification
+The factories are used to simplify how the system handles different file types. Instead of the rest of the code deciding whether to use a CSV, JSON, or XML parse ,or how to pick a random file,the factories handle all of this in one place. This keeps file-handling code clean, avoids repeating the same logic everywhere, and makes it easy to add new file formats later without changing other parts of the program.
+
+The factories make it easier to create and initialize players by putting all the setup rules in one location. This means the game does not need to worry about how players are built or what starting values they need. If the game adds new player types or changes how players are initialized, those changes only happen in the factory classes, keeping the rest of the system simple and consistent.
 
 
 
@@ -26,6 +32,7 @@ The Facade pattern is used to make report generation easier and cleaner for the 
 ## Observer
 
 #### Usage
+Logging(EventListener,SimpleEventListener,EventPublisher,SimpleEventPublisher,EventRecord,CSVEventLogger,LogHelper)
 
 
 
