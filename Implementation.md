@@ -45,7 +45,8 @@ cd comp3607-project
 
 ### 2. Build the Application
 ```
-mvn clean package
+mvn clean install
+mvn package
 mvn site
 ```
 
