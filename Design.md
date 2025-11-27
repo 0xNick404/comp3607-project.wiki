@@ -48,6 +48,7 @@ Gameplay Logic (GameState.java, GameEngine.java, PlayerTurnState.java, SelectQue
 #### Usage
 
 File Parsing (FileParserStrategy.java, FileParserContext.java, CSVFileParser.java, JSONFileParser.java, XMLFileParser.java)
+
 Report( TXTReportGenerator(Concrete Strategy),PDFReportGenerator(Concrete Strategy),DocxReportGenerator(Concrete Strategy),ReportGenerator(Strategy Interface))
 
 
