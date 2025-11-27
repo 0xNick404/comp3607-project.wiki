@@ -55,18 +55,20 @@
 
 ## Single Responsibility Principle
 
-
+A class should have only one reason to change.
 
 ## Open/Closed Principle
 
+Software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification.
 
+## Liskov's Substitution Principle
 
-## Liskov Substitution Principle
-
-
+Derived or child classes must be substitutable for their base or parent classes
 
 ## Interface Segregation Principle
 
-
+Do not force any client to implement an interface which is irrelevant to them.
 
 ## Dependency Inversion Principle
+
+High-level modules should not depend on low-level modules. Both should depend on abstractions.
